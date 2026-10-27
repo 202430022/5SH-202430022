@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>Feeds of gfx.wildfire from Inoreader [https://www.inoreader.com]</title>
+  </head>
+  <body>
+    <outline text="Axe 1 - Cybersécurité applicative" title="Axe 1 - Cybersécurité applicative">
+      <outline text="The Hacker News" title="The Hacker News" type="rss" xmlUrl="https://feeds.feedburner.com/TheHackersNews" htmlUrl="https://thehackernews.com/"/>
+      <outline text="PortSwigger Web Security Blog" title="PortSwigger Web Security Blog" type="rss" xmlUrl="https://portswigger.net/blog/rss" htmlUrl="https://portswigger.net/blog"/>
+      <outline text="National Vulnerability Database" title="National Vulnerability Database" type="rss" xmlUrl="https://nvd.nist.gov/feeds/xml/cve/misc/nvd-rss.xml" htmlUrl="https://web.nvd.nist.gov/view/vuln/search"/>
+      <outline text="GitHub Security Lab | Advisories" title="GitHub Security Lab | Advisories" type="rss" xmlUrl="https://securitylab.github.com/advisories/feed.xml" htmlUrl="https://securitylab.github.com/"/>
+      <outline text="OWASP" title="OWASP" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCe8j61ABYDuPTdtjItD2veA" htmlUrl="https://www.youtube.com/channel/UCe8j61ABYDuPTdtjItD2veA/videos"/>
+      <outline text="/r/netsec - Information Security News &amp; Discussion" title="/r/netsec - Information Security News &amp; Discussion" type="rss" xmlUrl="https://www.reddit.com/r/netsec/.rss" htmlUrl="https://www.reddit.com/r/netsec/"/>
+    </outline>
+    <outline text="Axe 2 - Chaîne d'approvisionnement" title="Axe 2 - Chaîne d'approvisionnement">
+      <outline text="Krebs on Security" title="Krebs on Security" type="rss" xmlUrl="https://krebsonsecurity.com/feed/" htmlUrl="https://krebsonsecurity.com/"/>
+      <outline text="CISA Analysis Reports" title="CISA Analysis Reports" type="rss" xmlUrl="https://www.cisa.gov/cybersecurity-advisories/all.xml" htmlUrl="https://www.cisa.gov/"/>
+      <outline text="cybersecurity" title="cybersecurity" type="rss" xmlUrl="https://www.reddit.com/r/cybersecurity/.rss" htmlUrl="https://www.reddit.com/r/cybersecurity/"/>
+      <outline text="Blog – Snyk" title="Blog – Snyk" type="rss" xmlUrl="https://snyk.io/blog/feed/" htmlUrl="https://snyk.io/"/>
+      <outline text="The latest security news for developers - The GitHub Blog" title="The latest security news for developers - The GitHub Blog" type="rss" xmlUrl="https://github.blog/security/feed/" htmlUrl="https://github.blog/security/"/>
+      <outline text="npm, Inc. Status - Incident History" title="npm, Inc. Status - Incident History" type="rss" xmlUrl="https://status.npmjs.org/history.rss" htmlUrl="https://status.npmjs.org/"/>
+    </outline>
+    <outline text="Axe 3 - Outils de scan" title="Axe 3 - Outils de scan">
+      <outline text="John Hammond" title="John Hammond" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCVeW9qkBjo3zosnqUbG7CFw" htmlUrl="http://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw"/>
+      <outline text="Hacker News" title="Hacker News" type="rss" xmlUrl="https://news.ycombinator.com/rss" htmlUrl="https://news.ycombinator.com/"/>
+      <outline text="Release notes from trivy" title="Release notes from trivy" type="rss" xmlUrl="https://github.com/aquasecurity/trivy/releases.atom" htmlUrl="https://github.com/aquasecurity/trivy/releases"/>
+      <outline text="Release notes from semgrep" title="Release notes from semgrep" type="rss" xmlUrl="https://github.com/semgrep/semgrep/releases.atom" htmlUrl="https://github.com/semgrep/semgrep/releases"/>
+    </outline>
+    <outline text="Stratégique" title="Stratégique">
+      <outline text="CNCF - Blog" title="CNCF - Blog" type="rss" xmlUrl="https://rsshub.app/cncf" htmlUrl="https://www.cncf.io/blog/"/>
+      <outline text="CISA KEV Tracker" title="CISA KEV Tracker" type="rss" xmlUrl="https://mastodon.social/@cisakevtracker.rss" htmlUrl="https://mastodon.social/@cisakevtracker"/>
+      <outline text="Google Alert - &quot;agent&quot; + (IA OR AI)" title="Google Alert - &quot;agent&quot; + (IA OR AI)" type="rss" xmlUrl="https://www.google.com/alerts/feeds/12131278369280256987/15667348730533244983" htmlUrl="https://www.google.com/alerts/feeds/12131278369280256987/15667348730533244983"/>
+      <outline text="Google Alert - &quot;supply chain attack&quot; AND (npm OR PyPI)" title="Google Alert - &quot;supply chain attack&quot; AND (npm OR PyPI)" type="rss" xmlUrl="https://www.google.com/alerts/feeds/12131278369280256987/14676671267337834183" htmlUrl="https://www.google.com/alerts/feeds/12131278369280256987/14676671267337834183"/>
+      <outline text="CrowdStrike" title="CrowdStrike" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCsRdY9CtEVWTNO4ulwfzqVA" htmlUrl="http://www.youtube.com/channel/UCsRdY9CtEVWTNO4ulwfzqVA"/>
+      <outline text="Google Alert - &quot;reverse engineer&quot;" title="Google Alert - &quot;reverse engineer&quot;" type="rss" xmlUrl="https://www.google.com/alerts/feeds/12131278369280256987/1616902684518000412" htmlUrl="https://www.google.com/alerts/feeds/12131278369280256987/1616902684518000412"/>
+    </outline>
+  </body>
+</opml>
