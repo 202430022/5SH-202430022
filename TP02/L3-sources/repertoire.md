@@ -11,7 +11,7 @@ Tableau de **15 sources minimum**, tirées de celles réellement suivies. Mise �
 | 5 | The Hacker News | https://thehackernews.com/ | THN Media | Média spécialisé | Axe 1 | Sectorielle | /25 | - |
 | 6 | r/netsec | https://www.reddit.com/r/netsec/ | Communauté Reddit | Communauté | Axe 1 | Réseaux sociaux | 15/25 | Retenue avec réserve |
 | 7 | GitHub Blog - Security | https://github.blog/security/ | GitHub | Engineering blog | Axe 2 | Sectorielle | /25 | - |
-| 8 | Snyk Blog | https://snyk.io/blog/ | Snyk | Média spécialisé / éditeur | Axe 2 | Sectorielle | /25 | - |
+| 8 | Snyk Blog | https://snyk.io/blog/ | Snyk | Média spécialisé / éditeur | Axe 2 | Sectorielle | 13/25 | Rejetée |
 | 9 | CISA Cybersecurity Advisories | https://www.cisa.gov/news-events/cybersecurity-advisories | CISA | Source primaire (avis) | Axe 2 | Sécurité/Vuln. | /25 | - |
 | 10 | CISA KEV Catalog | https://www.cisa.gov/known-exploited-vulnerabilities-catalog | CISA | Source primaire (catalogue) | Axe 2 | Stratégique | /25 | - |
 | 11 | r/cybersecurity | https://www.reddit.com/r/cybersecurity/ | Communauté Reddit | Communauté | Axe 2 | Réseaux sociaux | /25 | - |
