@@ -7,7 +7,7 @@ Tableau de **15 sources minimum**, tirées de celles réellement suivies. Mise �
 | 1 | OWASP Top 10 | https://owasp.org/Top10/ | OWASP Foundation | Documentation officielle | Axe 1 | Sectorielle | /25 | - |
 | 2 | GitHub Security Advisories | https://github.com/advisories | GitHub | Source primaire (avis) | Axe 1 | Sécurité/Vuln. | /25 | - |
 | 3 | NVD | https://nvd.nist.gov/ | NIST | Source primaire (CVE) | Axe 1 | Sécurité/Vuln. | /25 | - |
-| 4 | PortSwigger Research | https://portswigger.net/research | PortSwigger | Engineering blog | Axe 1 | Sectorielle | /25 | - |
+| 4 | PortSwigger Research | https://portswigger.net/research | PortSwigger | Engineering blog | Axe 1 | Sectorielle | 20/25 | Retenue |
 | 5 | The Hacker News | https://thehackernews.com/ | THN Media | Média spécialisé | Axe 1 | Sectorielle | /25 | - |
 | 6 | r/netsec | https://www.reddit.com/r/netsec/ | Communauté Reddit | Communauté | Axe 1 | Réseaux sociaux | /25 | - |
 | 7 | GitHub Blog - Security | https://github.blog/security/ | GitHub | Engineering blog | Axe 2 | Sectorielle | /25 | - |
