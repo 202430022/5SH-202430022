@@ -9,7 +9,7 @@ Tableau de **15 sources minimum**, tirées de celles réellement suivies. Mise �
 | 3 | NVD | https://nvd.nist.gov/ | NIST | Source primaire (CVE) | Axe 1 | Sécurité/Vuln. | /25 | - |
 | 4 | PortSwigger Research | https://portswigger.net/research | PortSwigger | Engineering blog | Axe 1 | Sectorielle | 20/25 | Retenue |
 | 5 | The Hacker News | https://thehackernews.com/ | THN Media | Média spécialisé | Axe 1 | Sectorielle | /25 | - |
-| 6 | r/netsec | https://www.reddit.com/r/netsec/ | Communauté Reddit | Communauté | Axe 1 | Réseaux sociaux | /25 | - |
+| 6 | r/netsec | https://www.reddit.com/r/netsec/ | Communauté Reddit | Communauté | Axe 1 | Réseaux sociaux | 15/25 | Retenue avec réserve |
 | 7 | GitHub Blog - Security | https://github.blog/security/ | GitHub | Engineering blog | Axe 2 | Sectorielle | /25 | - |
 | 8 | Snyk Blog | https://snyk.io/blog/ | Snyk | Média spécialisé / éditeur | Axe 2 | Sectorielle | /25 | - |
 | 9 | CISA Cybersecurity Advisories | https://www.cisa.gov/news-events/cybersecurity-advisories | CISA | Source primaire (avis) | Axe 2 | Sécurité/Vuln. | /25 | - |
