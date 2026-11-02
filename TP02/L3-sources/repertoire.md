@@ -20,7 +20,7 @@ Tableau de **15 sources minimum**, tirées de celles réellement suivies. Mise �
 | 14 | Semgrep releases | https://github.com/semgrep/semgrep/releases | Semgrep Inc. | Source primaire (releases) | Axe 3 | Sectorielle | /25 | - |
 | 15 | Hacker News | https://news.ycombinator.com/ | Y Combinator | Communauté | Axe 3 | Réseaux sociaux | /25 | - |
 | 16 | YouTube - chaîne technique | https://www.youtube.com/ | YouTube | Communauté (vidéo) | Axe 3 | Réseaux sociaux | /25 | - |
-| 17 | ThoughtWorks Technology Radar | https://www.thoughtworks.com/radar | ThoughtWorks | Rapport stratégique | Axe 1/2/3 | Stratégique | /25 | - |
+| 17 | ThoughtWorks Technology Radar | https://www.thoughtworks.com/radar | ThoughtWorks | Rapport stratégique | Axe 1/2/3 | Stratégique | 18/25 | Retenue avec réserve |
 | 18 | Snyk « State of Open Source Security » | https://snyk.io/reports/open-source-security/ | Snyk | Rapport sectoriel | Axe 2 | Stratégique | /25 | - |
 | 19 | Stack Overflow Developer Survey | https://survey.stackoverflow.co/ | Stack Overflow | Rapport sectoriel | Axe 3 | Stratégique | /25 | - |
 | 20 | Verizon DBIR | https://www.verizon.com/business/resources/reports/dbir/ | Verizon | Rapport sectoriel | Axe 1 | Stratégique | /25 | - |
