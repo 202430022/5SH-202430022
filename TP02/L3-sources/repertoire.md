@@ -25,6 +25,7 @@ Tableau de **15 sources minimum**, tirées de celles réellement suivies. Mise �
 | 19 | Stack Overflow Developer Survey | https://survey.stackoverflow.co/ | Stack Overflow | Rapport sectoriel | Axe 3 | Stratégique | /25 | - |
 | 20 | Verizon DBIR | https://www.verizon.com/business/resources/reports/dbir/ | Verizon | Rapport sectoriel | Axe 1 | Stratégique | /25 | - |
 | 21 | ENISA Threat Landscape | https://www.enisa.europa.eu/topics/cyber-threats/threats-and-trends | ENISA | Rapport sectoriel | Axe 1 | Stratégique | /25 | - |
-| 22 | GitHub Octoverse | https://octoverse.github.com/ | GitHub | Rapport sectoriel | Axe 2 | Stratégique | /25 | - |
+| 22 | GitHub Octoverse | https://octoverse.github.com/ | GitHub | Rapport sectoriel | Axe 2 | Stratégique | /25 | — |
+| 23 | Top 10 des vulnérabilités web (2020) | https://www.securitytoday.com/articles/2020/03/15/top-10-web-vulnerabilities.aspx | SecurityToday | Média spécialisé | Axe 1 | Sectorielle | 9/25 | Rejetée |
 
 > 22 sources listées (minimum 15 respecté). Types de sources couverts (≥ 4) : documentation officielle, engineering blog, média spécialisé, rapport sectoriel/stratégique, communauté, source primaire (avis/CVE/releases/catalogue) - 6 types. 6 fiches CRAAP à produire dans `craap/` (dont ≥ 2 rejetées/déclassées, ≥ 1 communauté, ≥ 1 stratégique).
