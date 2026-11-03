@@ -1,0 +1,6 @@
+﻿[TP03] BENCHMARK frames=295 avg_fps=153.4 avg_ms=6.52 min_ms=5.55 max_ms=8.29 p99_ms=7.64 objets=500
+[TP03] BENCHMARK frames=295 avg_fps=164.6 avg_ms=6.07 min_ms=5.32 max_ms=7.74 p99_ms=7.29 objets=500
+[TP03] BENCHMARK frames=295 avg_fps=150.3 avg_ms=6.65 min_ms=5.72 max_ms=8.95 p99_ms=8.35 objets=500
+[TP03] BENCHMARK frames=295 avg_fps=1239.4 avg_ms=0.81 min_ms=0.65 max_ms=1.62 p99_ms=1.39 objets=0
+[TP03] BENCHMARK frames=295 avg_fps=1214.6 avg_ms=0.82 min_ms=0.66 max_ms=1.70 p99_ms=1.35 objets=0
+[TP03] BENCHMARK frames=295 avg_fps=1291.6 avg_ms=0.77 min_ms=0.65 max_ms=1.55 p99_ms=1.26 objets=0
