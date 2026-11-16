@@ -265,7 +265,7 @@ class TP03Demo(ShowBase):
             self.cubes.clear()
         else:
             # Mur de 25 x 20 = 500 cubes derrière le panda.
-            for i in range(500):
+            for i in range(5000):
                 col = i % 25
                 row = i // 25
                 cube = self.box.copyTo(self.render)
