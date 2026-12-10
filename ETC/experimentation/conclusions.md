@@ -21,4 +21,4 @@ Cas d'usage pertinents : vérifier la provenance d'une image reçue, signer des 
 
 ## Avis sur 5
 
-Note : **4 / 5**. L'outil est solide, rapide et bien documenté. La demi-point perdue vient de la confiance : sans liste de confiance et sans interface, la vérification demande de comprendre une notion de cryptographie que l'outil n'explique pas assez. Pour un développeur, c'est un excellent outil. Pour un utilisateur non technique, il faut une couche supplémentaire.
+Note : **4 / 5**. L'outil est solide, rapide et bien documenté. Le point perdu vient de la confiance : sans liste de confiance et sans interface, la vérification demande de comprendre une notion de cryptographie que l'outil n'explique pas assez. Pour un développeur, c'est un excellent outil. Pour un utilisateur non technique, il faut une couche supplémentaire.

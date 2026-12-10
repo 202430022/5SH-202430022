@@ -33,7 +33,7 @@ Huit essais ont couvert l'installation, la lecture, les rapports, la signature a
 
 **La confiance locale dépend de l'utilisateur.** L'essai 8 montre qu'il faut fournir soi-même une ancre de confiance (`trust --trust_anchors`) pour passer à l'état `Trusted`. C'est logique, mais cela suppose de savoir créer une autorité de certification. Sans cela, l'outil reste en « non approuvé ».
 
-**Pas d'interface.** L'outil est en ligne de commande uniquement. Pour un utilisateur non technique, il faut une couche supplémentaire, ce qui limite l'usage grand public.
+**Pas d'interface.** Les huit essais se font en ligne de commande, sans interface graphique. Un utilisateur non technique doit passer par un terminal, ce qui limite l'usage grand public.
 
 ## Retour sur la veille
 
@@ -71,7 +71,7 @@ Situation recommandée : une équipe de gestion d'archives numériques qui reço
 
 Situation déconseillée : un service de communication qui veut un bouton « vérifier » dans un navigateur pour des utilisateurs non techniques. L'outil n'a pas d'interface, et l'interprétation de `signingCredential.untrusted` demande une formation. Dans ce cas, il faut le combiner à une interface ou choisir une solution grand public.
 
-## Avis sur 5
+## Avis
 
 Note : **4 / 5**.
 
@@ -79,7 +79,7 @@ Limites de cette note : elle porte sur un usage technique et sur huit essais, pa
 
 En une phrase : c2patool signe et vérifie bien, mais une signature valide n'est pas une signature approuvée, et c'est à l'utilisateur de fournir la confiance.
 
-## Sources
+## Sources et références
 
 - Spécification C2PA 2.1 : <https://c2pa.org/specifications/specifications/2.1/index.html>
 - Dépôt c2patool : <https://github.com/contentauth/c2patool>

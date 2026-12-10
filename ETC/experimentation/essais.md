@@ -1,19 +1,19 @@
 # Essais
 
-Huit essais menés le **10 décembre 2026** avec c2patool 0.29.0 sur Windows 11 x64. Les commandes partent d'un dossier de travail contenant le sous-dossier `sample/` fourni avec l'outil.
+Huit essais menés le **10 décembre 2026** avec c2patool 0.29.0 sur Windows 11 x64. Six essais couvrent les fonctionnalités de base. Deux essais, le chaînage parent et le certificat maison, portent sur des fonctionnalités avancées ou peu documentées. Les commandes partent d'un dossier de travail contenant le sous-dossier `sample/` fourni avec l'outil.
 
 ## Tableau récapitulatif
 
-| # | Objectif | Hypothèse | Résultat |
-|---|---|---|---|
-| 1 | Version et lecture | H1, H2 | Réussi |
-| 2 | Rapports détaillés | H2 | Réussi |
-| 3 | Signature avec certificat de test | H3 | Réussi, non approuvé |
-| 4 | Intention de création | H4 | Réussi |
-| 5 | Parent et dérivé | H5 | Réussi avec adaptation |
-| 6 | Sidecar | H6 | Réussi |
-| 7 | Altération | H7 | Réussi |
-| 8 | Certificat maison | H8 | Réussi |
+| # | Objectif | Niveau | Hypothèse | Résultat |
+|---|---|---|---|---|
+| 1 | Version et lecture | base | H1, H2 | Réussi |
+| 2 | Rapports détaillés | base | H2 | Réussi |
+| 3 | Signature avec certificat de test | base | H3 | Réussi, non approuvé |
+| 4 | Intention de création | base | H4 | Réussi |
+| 5 | Parent et dérivé | avancé | H5 | Réussi avec adaptation |
+| 6 | Sidecar | base | H6 | Réussi |
+| 7 | Altération | base | H7 | Réussi |
+| 8 | Certificat maison | avancé | H8 | Réussi |
 
 ## Essai 1 : version et lecture
 

@@ -23,7 +23,7 @@ Inclus : installation, lecture, signature, création, parent, sidecar, altérati
 
 ## Environnement de test
 
-Choix : installation directe sur le poste Windows 11, sans machine virtuelle ni conteneur. Justification : l'outil est un exécutable portable, sans service ni dépendance système pour les essais de base. Une VM ou un conteneur ajouterait du temps de préparation sans rien apporter. OpenSSL, nécessaire au seul essai avancé, est fourni par WSL déjà présent sur le poste.
+Choix : installation directe sur le poste Windows 11, sans machine virtuelle ni conteneur. Justification : l'outil est un exécutable portable, sans service ni dépendance système pour les essais de base. Une VM ou un conteneur ajouterait du temps de préparation sans rien apporter. OpenSSL, nécessaire à l'essai avancé sur le certificat, est fourni par WSL déjà présent sur le poste.
 
 ## Étapes
 
