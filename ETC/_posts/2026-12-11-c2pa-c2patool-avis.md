@@ -13,7 +13,7 @@ c2patool est-il un outil utilisable pour signer et vérifier la provenance d'une
 
 ## Ce que j'ai testé
 
-Huit essais ont couvert l'installation, la lecture, les rapports, la signature avec le certificat de test, la création, le chaînage parent, le mode sidecar, l'altération et le certificat maison. Les commandes et les résultats sont dans [les essais](https://github.com/202430022/5SH-202430022/blob/main/ETC/experimentation/essais.md). Chaque essai avait une hypothèse écrite avant de commencer.
+Huit essais ont couvert l'installation, la lecture, les rapports, la signature avec le certificat de test, la création, le chaînage parent, le mode sidecar, l'altération et le certificat maison. Les commandes et les résultats sont dans [les essais](https://github.com/202430022/5SH-202430022/blob/main/ETC/experimentation/essais.md), et les procédures sont détaillées dans le [wiki](https://github.com/202430022/5SH-202430022/wiki). Chaque essai avait une hypothèse écrite avant de commencer. Cet avis fait suite à [l'article de veille]({% post_url 2026-12-10-c2pa-c2patool-veille %}).
 
 ## Forces
 

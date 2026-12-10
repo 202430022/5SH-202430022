@@ -38,15 +38,28 @@ Les sources secondaires insistent sur l'usage : les Content Credentials visent �
 
 La source tertiaire, Wikipédia, situe les acteurs : la C2PA réunit des entreprises des médias, de la tech et de l'édition. Elle aide à comprendre l'écosystème, mais elle ne remplace pas la spécification pour les détails techniques.
 
+Qui la développe : la coalition C2PA rassemble des acteurs des médias, de la tech et de l'édition, et l'outil c2patool est maintenu par la Content Authenticity Initiative. État actuel : la spécification en est à la version 2.1 et l'outil à la version 0.29.0, publiée en novembre 2026, avec un dépôt toujours actif. Solutions de rechange : les métadonnées Exif et XMP, qui décrivent l'appareil et les réglages mais ne sont pas signées, le filigrane numérique, qui résiste à la copie mais pas à un recadrage, et les registres sur chaîne de blocs, plus lourds à mettre en place.
+
 ## Les sources
 
-Douze sources ont été examinées avec la méthode CRAAP. Dix sont retenues. Elles couvrent les trois niveaux :
+Douze sources ont été examinées avec la méthode CRAAP. Dix sont retenues.
 
-- primaire : la spécification C2PA, le dépôt c2patool, la documentation d'utilisation et de signature, le registre de conformité et le vocabulaire IPTC ;
-- secondaire : le site de la Content Authenticity Initiative, son blogue et un article de presse spécialisée ;
-- tertiaire : la page Wikipédia sur la coalition.
+| Source | Type | Catégorie | CRAAP | Décision |
+|---|---|---|---|---|
+| Spécification C2PA 2.1 | primaire | norme | 24 / 25 | retenue |
+| Dépôt c2patool | primaire | dépôt du projet | 25 / 25 | retenue |
+| Documentation d'utilisation | primaire | documentation officielle | 25 / 25 | retenue |
+| Documentation de signature | primaire | documentation officielle | 24 / 25 | retenue |
+| Registre de conformité C2PA | primaire | registre | 23 / 25 | retenue |
+| Vocabulaire IPTC | primaire | norme | 23 / 25 | retenue |
+| Content Authenticity Initiative | secondaire | site de l'organisation | 18 / 25 | retenue |
+| Blogue d'ingénierie | secondaire | blogue | 18 / 25 | retenue |
+| Article de presse spécialisée | secondaire | média spécialisé | 17 / 25 | retenue |
+| Wikipédia, C2PA | tertiaire | encyclopédie | 15 / 25 | retenue |
+| Article de 2021 | secondaire | article de presse | 13 / 25 | écartée |
+| Wikipédia sans références | tertiaire | encyclopédie | 12 / 25 | écartée |
 
-Le détail des cotes et des constats est consigné dans [le fichier des sources](https://github.com/202430022/5SH-202430022/blob/main/ETC/veille/sources.md).
+Le détail des constats est consigné dans [le fichier des sources](https://github.com/202430022/5SH-202430022/blob/main/ETC/veille/sources.md).
 
 ## Les sources écartées
 
@@ -65,7 +78,7 @@ La veille laisse une question ouverte : que se passe-t-il vraiment quand on sign
 7. le mode sidecar ;
 8. l'altération et le certificat maison.
 
-Chaque essai sera comparé à une hypothèse écrite avant de commencer. Les erreurs seront documentées avec la méthode CRASH.
+Chaque essai sera comparé à une hypothèse écrite avant de commencer. Les erreurs seront documentées avec la méthode CRASH. Les résultats et l'avis complet sont dans [l'article d'avis]({% post_url 2026-12-11-c2pa-c2patool-avis %}).
 
 ## Sources et références
 
