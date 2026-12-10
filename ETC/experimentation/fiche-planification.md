@@ -21,6 +21,10 @@ Vérifier ce que **c2patool 0.29.0** permet réellement de faire sur un poste Wi
 
 Inclus : installation, lecture, signature, création, parent, sidecar, altération, certificat maison. Exclus : vidéo, audio, serveur de signature en ligne, intégration applicative.
 
+## Environnement de test
+
+Choix : installation directe sur le poste Windows 11, sans machine virtuelle ni conteneur. Justification : l'outil est un exécutable portable, sans service ni dépendance système pour les essais de base. Une VM ou un conteneur ajouterait du temps de préparation sans rien apporter. OpenSSL, nécessaire au seul essai avancé, est fourni par WSL déjà présent sur le poste.
+
 ## Étapes
 
 1. Télécharger et décompresser l'archive Windows.
@@ -64,4 +68,10 @@ Inclus : installation, lecture, signature, création, parent, sidecar, altérati
 
 ## Écarts
 
-Rédigé après les essais. Les écarts réels sont consignés dans le journal de bord et dans `essais.md`.
+Rédigé après les essais. Trois écarts par rapport au plan :
+
+- Le chaînage parent (essai 5) a demandé de copier les ressources du parent à la racine du dossier de travail, car `-p ./ingredient` ne les trouvait pas. La procédure a été adaptée.
+- Le certificat maison (essai 8) a utilisé OpenSSL 3.5 sous WSL, comme prévu, mais a exigé un usage étendu `emailProtection` sur le certificat signataire, non prévu au départ.
+- La première signature a échoué à cause d'un fichier JSON encodé avec BOM. L'écriture en UTF-8 sans BOM a corrigé le problème.
+
+Les huit hypothèses ont tout de même été validées.

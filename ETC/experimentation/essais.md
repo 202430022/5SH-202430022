@@ -33,6 +33,9 @@ Huit essais menés le **10 décembre 2026** avec c2patool 0.29.0 sur Windows 11 
   - `c2patool sample/C.jpg --certs`
 - Attendu : résumé, détail, arbre et certificats.
 - Obtenu : `--info` affiche la taille du manifeste (36,46 % du fichier), l'erreur `signingCredential.untrusted` et `One manifest`. `--tree` montre deux assertions : `stds.schema-org.CreativeWork` et `c2pa.actions.v2`.
+
+![Sortie de c2patool sample/C.jpg --info](images/essai-02-info.png)
+
 - Observation : `--info` suffit pour un contrôle rapide, `--tree` aide à comprendre la structure.
 
 ## Essai 3 : signature avec certificat de test
@@ -42,6 +45,9 @@ Huit essais menés le **10 décembre 2026** avec c2patool 0.29.0 sur Windows 11 
 - Commande : `c2patool sample/image.jpg -m manifest.json -o signed.jpg`.
 - Attendu : signature valide mais non approuvée.
 - Obtenu : fichier `signed.jpg`, puis `--info` affiche `signingCredential.untrusted` et `One manifest`.
+
+![Sortie de la signature et de la verification](images/essai-03-signature.png)
+
 - Observation : H3 validée. La signature est techniquement valide, mais le certificat de test n'est pas sur une liste de confiance. Ce n'est pas un échec, c'est le comportement attendu.
 
 ## Essai 4 : intention de création
@@ -76,6 +82,9 @@ Huit essais menés le **10 décembre 2026** avec c2patool 0.29.0 sur Windows 11 
 - Commande : inversion d'un octet à 70 % du fichier `signed.jpg` avec PowerShell, puis `c2patool tampered.jpg --info`.
 - Attendu : une erreur de hachage.
 - Obtenu : `assertion.dataHash.mismatch` en plus de `signingCredential.untrusted`.
+
+![Verification apres alteration du fichier](images/essai-07-alteration.png)
+
 - Observation : H7 validée. La vérification détecte bien la modification. Un ré-encodage complet de l'image retire aussi le manifeste : `No C2PA Manifests`.
 
 ## Essai 8 : certificat maison
