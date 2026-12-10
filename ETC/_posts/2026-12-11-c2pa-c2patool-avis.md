@@ -67,7 +67,9 @@ flowchart LR
 
 ## Pour quel contexte
 
-c2patool convient à un développeur, à une équipe d'archive ou à un média qui veut automatiser la signature et la vérification. Il convient moins à un utilisateur seul qui cherche un bouton « vérifier » dans une interface. Pour un usage grand public, il faut le combiner à un outil plus visuel.
+Situation recommandée : une équipe de gestion d'archives numériques qui reçoit des images de plusieurs fournisseurs et doit vérifier leur origine avant diffusion. c2patool s'intègre dans un script de contrôle en lot, signe les fichiers produits et signale ceux dont la signature est absente ou non approuvée. Le coût nul et l'automatisation en font un bon choix pour ce contexte.
+
+Situation déconseillée : un service de communication qui veut un bouton « vérifier » dans un navigateur pour des utilisateurs non techniques. L'outil n'a pas d'interface, et l'interprétation de `signingCredential.untrusted` demande une formation. Dans ce cas, il faut le combiner à une interface ou choisir une solution grand public.
 
 ## Avis sur 5
 

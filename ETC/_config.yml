@@ -11,6 +11,9 @@ lang: fr
 # Change to your timezone › https://zones.arilyn.cc
 timezone: America/Toronto
 
+# Publier les articles datés du lendemain (remise le 11 décembre)
+future: true
+
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
