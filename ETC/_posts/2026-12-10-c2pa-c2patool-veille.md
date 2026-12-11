@@ -56,14 +56,14 @@ Douze sources ont été examinées avec la méthode CRAAP. Dix sont retenues.
 | Blogue d'ingénierie | secondaire | blogue | 18 / 25 | retenue |
 | Article de presse spécialisée | secondaire | média spécialisé | 17 / 25 | retenue |
 | Wikipédia, C2PA | tertiaire | encyclopédie | 15 / 25 | retenue |
-| Article de 2021 | secondaire | article de presse | 13 / 25 | écartée |
-| Wikipédia sans références | tertiaire | encyclopédie | 12 / 25 | écartée |
+| BBC, Project Origin (2021) | secondaire | média spécialisé | 16 / 25 | écartée |
+| Wired, contenu commandité | secondaire | contenu commandité | 14 / 25 | écartée |
 
 Le détail des constats est consigné dans [le fichier des sources](https://github.com/202430022/5SH-202430022/blob/main/ETC/veille/sources.md).
 
 ## Les sources écartées
 
-Deux sources ont été rejetées. Un article de 2021 sur les débuts de la C2PA est trop ancien : la norme et l'outil ont changé, et les commandes citées ne correspondent plus à la version 0.29.0. C'est un problème de **Currency**. Une page Wikipédia sans références a été écartée pour ses faiblesses d'**Authority** et d'**Accuracy** : plusieurs affirmations ne peuvent pas être vérifiées.
+Deux sources ont été rejetées. Un article de la BBC de 2021 sur Project Origin est trop ancien : il précède la spécification 2.1 et la version 0.29.0, et son vocabulaire ne correspond plus à l'outil actuel. C'est un problème de **Currency**. Un contenu commandité de Wired a été écarté pour son **Purpose** : il est publié dans un espace sponsorisé, sans référence vérifiable, et son but est promotionnel.
 
 ## Ce que je vais vérifier
 

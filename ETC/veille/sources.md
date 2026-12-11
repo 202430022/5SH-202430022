@@ -126,29 +126,29 @@ Ce document recense les sources utilisées pour préparer la veille et l'expéri
 
 ## Sources écartées
 
-### A. Article de 2021 sur les débuts de la C2PA
+### A. BBC, Project Origin, one year on (2021)
 
 - Type : secondaire
-- Catégorie : article de presse
-- URL : exemple, non retenu
-- Currency, 1 : périmé, la norme et l'outil ont changé depuis.
-- Relevance, 3 : sujet proche, mais commandes obsolètes.
-- Authority, 3 : média connu.
-- Accuracy, 3 : exact à sa date, faux aujourd'hui.
-- Purpose, 3 : informer.
-- Total : 13 / 25. Décision : écartée pour le critère **Currency**.
+- Catégorie : média spécialisé
+- URL : <https://www.bbc.co.uk/mediacentre/articles/2021/project-origin-one-year-on>
+- Currency, 2 : article de 2021, antérieur à la spécification 2.1 et à la version 0.29.0.
+- Relevance, 3 : sujet proche, mais vocabulaire et outils d'une autre époque.
+- Authority, 4 : source interne d'un membre fondateur.
+- Accuracy, 3 : exact à sa date, incomplet aujourd'hui.
+- Purpose, 4 : informer sur un projet.
+- Total : 16 / 25. Décision : écartée pour le critère **Currency**.
 
-### B. Wikipédia en anglais, page sans références
+### B. Wired, contenu commandité sur la chaîne de confiance
 
-- Type : tertiaire
-- Catégorie : encyclopédie
-- URL : exemple, non retenu
-- Currency, 2 : page peu suivie.
-- Relevance, 3 : sujet connexe.
-- Authority, 2 : aucun auteur identifiable.
-- Accuracy, 2 : plusieurs affirmations sans note de bas de page.
-- Purpose, 3 : synthèse encyclopédique.
-- Total : 12 / 25. Décision : écartée pour les critères **Authority** et **Accuracy**.
+- Type : secondaire
+- Catégorie : contenu commandité
+- URL : <https://www.wired.com/sponsored/story/content-authenticitys-chain-of-trust-reaches-cameras/>
+- Currency, 3 : page encore accessible, sans date de mise à jour.
+- Relevance, 4 : parle bien de la provenance des images.
+- Authority, 3 : média connu, mais texte signé par un annonceur.
+- Accuracy, 3 : affirmations invérifiables, aucune référence.
+- Purpose, 1 : contenu commandité, but promotionnel évident.
+- Total : 14 / 25. Décision : écartée pour le critère **Purpose**.
 
 ## Bilan
 
