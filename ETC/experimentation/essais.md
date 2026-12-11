@@ -95,6 +95,14 @@ Huit essais menés le **10 décembre 2026** avec c2patool 0.29.0 sur Windows 11 
 - Obtenu : avant approbation, `signingCredential.untrusted`. Après `trust --trust_anchors`, la sortie contient `signingCredential.trusted` et `validation_state: Trusted`.
 - Observation : H8 validée. La confiance dépend d'une ancre fournie par l'utilisateur, pas de l'outil seul.
 
+## Erreur volontaire : sortie au mauvais format
+
+- Objectif : provoquer une erreur et la diagnostiquer avec CRASH.
+- Commande : `c2patool sample/image.jpg -m manifest.json -o signed.png`.
+- Attendu : un fichier PNG signé.
+- Obtenu : erreur `Error: Output type must match source type`.
+- Observation : l'outil refuse d'écrire un JPEG dans un conteneur PNG. Diagnostic CRASH : message collecté et recopié, documentation de sortie relue, question reformulée, recherche du message dans le dépôt, puis contournement en gardant l'extension `.jpg`. La règle des 20 minutes a été appliquée avant de changer d'approche. Le cas est aussi documenté dans le [journal de bord](journal-de-bord.md) et dans le wiki, page « Extension de sortie invalide ».
+
 ## Conclusion des essais
 
 Les huit hypothèses sont validées. Deux essais ont demandé une adaptation : le chaînage parent, qui exige les fichiers du parent à la racine, et le certificat maison, qui dépend d'OpenSSL. Les erreurs rencontrées sont documentées dans le journal de bord et dans les pages de dépannage du wiki.

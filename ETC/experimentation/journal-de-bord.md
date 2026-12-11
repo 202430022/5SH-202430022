@@ -123,6 +123,6 @@ Dépannage CRASH, cas de l'erreur de sortie :
 - **S**earch : recherche du message exact dans le dépôt et les issues.
 - **H**elp : demande à un pair, puis contournement en gardant la même extension.
 
-Application de la règle des 20 minutes : l'essai parent a été documenté, la source a changé, et l'essai a été repris après une pause. Aucun blocage n'a dépassé 40 minutes.
+Application de la règle des 20 minutes : après 20 minutes sans progrès sur une piste, la source ou l'approche a changé. Aucune piste n'a été poursuivie plus de 20 minutes d'affilée sans résultat.
 
 Prochaine étape : rédiger les conclusions.
